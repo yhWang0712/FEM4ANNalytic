@@ -1,0 +1,11 @@
+{
+  "files": {
+    "results_lid/frequencies.csv": "365415117a7828b08e2215d95c03cfb669ff19fe1d50502d3dfaf37a5b95ad43",
+    "results_hybrid/convergence.csv": "43a5984a625415ab2bb200a6c0da01cac06a89fa96e8d46b0688a5077eeb8ed6",
+    "results_joints/validation.csv": "f1551945fdf5b109293ade96249213debb0c069331634af47b559720586441fe"
+  },
+  "lid_hz": 144.59416149,
+  "hybrid_max_pct": 0.5168782067118016,
+  "joints_max_pct": 0.0002557542659653578,
+  "joints_min_cos2": 0.9999996209180526
+}

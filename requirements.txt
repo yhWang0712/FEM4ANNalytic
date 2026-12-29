@@ -1,0 +1,47 @@
+# pcb-housing-fem (FEniCSx + SLEPc/MUMPS backend) | Conda MatchSpecs for Linux x86_64
+#
+# Install base Conda environment (do NOT use pip install -r requirements.txt):
+#   conda create -n fdes --override-channels -c conda-forge --file requirements.txt
+#   conda activate fdes
+#
+# Then install the two pure-Python packages without overriding Conda numpy/scipy:
+#   python -m pip install --no-deps meshio==5.3.5 scikit-fem==11.0.0
+#
+# Verify:
+#   OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=3 python -m unittest -v test_fem test_joints test_hybrid
+
+# Python and compiler used by FFCx for JIT compilation
+python=3.11.18
+gcc
+cffi
+setuptools
+
+# FEniCSx
+fenics-dolfinx=0.11.0
+fenics-basix=0.11.0
+fenics-ffcx=0.11.0
+fenics-ufl=2026.1.0
+
+# MPI, real-valued eigensolvers and sparse direct factorization
+mpi=*=mpich
+mpich=5.0.1
+mpi4py=4.1.2
+petsc=3.25.6=real*
+petsc4py=3.25.6
+slepc=3.25.2=real*
+slepc4py=3.25.2
+mumps-mpi=5.8.2
+
+# OpenMP BLAS
+libblas=*=*openblas
+liblapack=*=*openblas
+libopenblas=0.3.34=openmp_*
+
+# Core numerical & plotting libraries
+numpy=2.4.6
+scipy=1.17.1
+matplotlib-base=3.11.2
+pillow=13.0.0
+
+# Optional 3D visualization (PyVista / VTK from conda-forge)
+pyvista=0.49.3

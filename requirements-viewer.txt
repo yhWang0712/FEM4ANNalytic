@@ -1,0 +1,11 @@
+# Additional pure-Python / notebook viewer packages installed via pip inside the activated Conda env.
+# First create and activate the Conda environment from requirements.txt, then run:
+#   python -m pip install --no-deps meshio==5.3.5 scikit-fem==11.0.0
+#   python -m pip install -r requirements-viewer.txt
+# (PyVista / VTK are installed from conda-forge via requirements.txt.)
+meshio==5.3.5
+scikit-fem==11.0.0
+plotly==5.24.1
+nbformat>=5.10,<6
+ipywidgets>=8,<9
+ipykernel>=6.29,<7

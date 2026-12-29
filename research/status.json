@@ -1,0 +1,39 @@
+{
+  "phase": "P4 synthetic A only",
+  "run_id": "ecu100_v2",
+  "state": "passed",
+  "inputs_sha256": {
+    "model.py": "c8f0446035eb7240e8b31d2d143afaa3f487590fc1615b4bbe5d2cb5dc7967f6",
+    "fem.py": "f7b04e5681990bb97656b143013a14efdad7b8bfc175b0a87fe7721b38b1b328",
+    "joints.py": "80dedb23334424b264da86420649fa7e44eb967a06ec26eec5778b15888f16d9",
+    "populated.py": "72d60742a439d5b014368bba0e53bb6fc85fef417790f34a13584b6ede5346ab",
+    "hybrid.py": "3eeb7b21edfbf708a9a07afa1597d664df628b61da011f82d38a735d18fb8013",
+    "joint_stiffness.csv": "e8b70544eba6b120fe393131b662ebedb254091ab7552557499554799ac49ef4",
+    "research/layouts.py": "dce77e3cb9d51c6c4b7dd9e8396691a9ec21c8a5937ce47d1722e9f18d8a5ead",
+    "research/generate.py": "14ba78f36a70727448693db207af292c51ca82b7fcdf6666e593381a20214e35"
+  },
+  "config": "dataset/constants.json",
+  "seed": 20261228,
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "scikit-fem": "11.0.0",
+    "meshio": "5.3.5"
+  },
+  "device": "macOS-26.7.5-arm64-arm-64bit",
+  "python": "3.9.6 (default, Aug 25 2026, 21:26:21) \n[Clang 21.0.0 (clang-2100.3.34.2)]",
+  "commands": [
+    "/Users/OWU1SGH/Documents/project/pcb-housing-fem/research/generate.py",
+    "ecu100_v2",
+    "--full"
+  ],
+  "artifacts": [
+    "dataset"
+  ],
+  "metrics": {
+    "peak_rss_bytes": 4127965184,
+    "completed": 100
+  },
+  "failures": [],
+  "next": "CB verification; not training"
+}

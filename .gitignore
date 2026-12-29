@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Generated simulation & dataset outputs
+results/
+results_*/
+dataset/
+
+# OS / Editor
+.DS_Store
+*.swp
+*.tmp*
